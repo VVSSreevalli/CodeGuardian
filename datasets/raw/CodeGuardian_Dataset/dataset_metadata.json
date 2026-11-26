@@ -1,0 +1,41 @@
+{
+  "dataset": "CodeGuardian Dataset v2",
+  "total_examples": 10000,
+  "languages": {
+    "C": 715,
+    "C#": 715,
+    "C++": 715,
+    "Go": 715,
+    "Java": 714,
+    "JavaScript": 715,
+    "Kotlin": 714,
+    "PHP": 714,
+    "Python": 714,
+    "Ruby": 713,
+    "Rust": 714,
+    "SQL": 713,
+    "Swift": 714,
+    "TypeScript": 715
+  },
+  "tasks": {
+    "Bug Detection": 5000,
+    "Code Smell": 1500,
+    "Performance": 1500,
+    "Security": 2000
+  },
+  "labels": {
+    "Bug": 3000,
+    "Correct": 2000,
+    "Performance Issue": 1500,
+    "Smell": 1500,
+    "Vulnerability": 2000
+  },
+  "splits": {
+    "train": 7970,
+    "validation": 1008,
+    "test": 1022
+  },
+  "source": "synthetic_codegen",
+  "purpose": "University project development/training dataset",
+  "warning": "Synthetic dataset; not a published benchmark."
+}
