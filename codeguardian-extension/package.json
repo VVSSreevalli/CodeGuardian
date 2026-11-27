@@ -1,0 +1,44 @@
+{
+  "name": "codeguardian-extension",
+  "displayName": "CodeGuardian",
+  "description": "AI-powered code review, bug detection, and automated fix suggestions inside VS Code.",
+  "version": "0.1.0",
+  "publisher": "vvs-sreevalli",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "Programming Languages"
+  ],
+  "activationEvents": [
+    "onCommand:codeguardian.reviewCode"
+  ],
+  "main": "./out/index.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "codeguardian.reviewCode",
+        "title": "CodeGuardian: Review Selected Code"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "codeguardian.reviewCode",
+        "key": "ctrl+shift+g",
+        "when": "editorTextFocus"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "vscode:prepublish": "npm run compile"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.0.0"
+  }
+}
